@@ -70,3 +70,17 @@ The project contains 5,000 waste pickup records and supporting tables covering:
 This project demonstrates the use of SQL, Excel, Power BI, and Python to analyze operational data, identify performance trends, assess data quality, and develop actionable business recommendations.
 
 **Project Category:** Data Analytics | Operations Analytics
+
+## Power BI Dashboard Screenshots
+
+### Dashboard Page 1
+
+![Power BI Dashboard Page 1](Dashboard_Screenshots/Dashboard_Page1.png)
+
+### Dashboard Page 2
+
+![Power BI Dashboard Page 2](Dashboard_Screenshots/Dashboard_Page2.png)
+
+### Dashboard Page 3
+
+![Power BI Dashboard Page 3](Dashboard_Screenshots/Dashboard_Page3.png)
