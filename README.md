@@ -1,6 +1,5 @@
 # Waste-Collection-Operations-Analysis
 Data Analyst Portfolio Project using SQL, Excel, Power BI, Python and Statistics
-# Waste Collection Operations Analysis
 
 ## Project Overview
 This project analyzes 5,000 waste collection pickup records to evaluate operational performance, pickup status, revenue patterns, driver performance, and data quality.
@@ -22,7 +21,6 @@ The objective is to identify operational issues and provide data-driven recommen
 
 ## Dataset Overview
 The project contains 5,000 waste pickup records and supporting tables covering:
-
 - Waste Types
 - Areas
 - Customers
@@ -72,15 +70,35 @@ This project demonstrates the use of SQL, Excel, Power BI, and Python to analyze
 **Project Category:** Data Analytics | Operations Analytics
 
 ## Power BI Dashboard Screenshots
-
 ### Dashboard Page 1
-
 ![Power BI Dashboard Page 1](Dashboard_Screenshots/Dashboard_Page1.png)
 
 ### Dashboard Page 2
-
 ![Power BI Dashboard Page 2](Dashboard_Screenshots/Dashboard_Page2.png)
 
 ### Dashboard Page 3
-
 ![Power BI Dashboard Page 3](Dashboard_Screenshots/Dashboard_Page3.png)
+
+## Project Resources
+- [GitHub Repository](https://github.com/Karishma-Jeeragale/Waste-Collection-Operations-Analysis)
+- [Project Report (PDF)](Waste_Collection_Operations_Analysis_Report.pdf)
+
+## Business Questions
+1. What is the total number of pickups?
+2. What is the pickup status distribution?
+3. What is the pickup completion rate?
+4. Which area have the highest cancellation rate?
+5. Which area have the highest average pickup time?
+6. Which customer type generates more revenue?
+7. Which Customers generates the highest revenue?
+8. Which customer type has more pickups?
+9. Which drivers handle the highest number of pickups?
+10. Which drivers have the highest completion rate?
+11. Does driver experience relate to operational performance?
+12. Which vehicle types handle the highest number of pickups?
+13. Which vehicles have the highest fuel cost?
+14. Are vehicles being utilized efficiently?
+15. Which waste types generates the highest revenue?
+16. Which waste types have the highest collected weight?
+17. Which waste types contribute the most CO2 savings?
+18. Which areas have a cancellation rate higher than the overall cancellation rate?
